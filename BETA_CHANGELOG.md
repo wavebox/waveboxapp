@@ -1,3 +1,14 @@
+<h3>Version 159.3.43 beta <span class="date">2/12/2026</span></h3>
+<ul>
+  <li>Experimental Local MCP support</li>
+  <li>The Brainbox skills picker now opens as a popover centred over the window it was opened from</li>
+  <li>Fix a crash that could happen when focus returned from the webdock</li>
+</ul>
+
+[Downloads](https://wavebox.io/download/release/159.3.43.3)
+
+---
+
 <h3>Version 159.3.39 beta <span class="date">25/11/2026</span></h3>
 <ul>
   <li>Update to Chromium 159.0.8154.34</li>
@@ -160,24 +171,6 @@
 </ul>
 
 [Downloads](https://wavebox.io/download/release/157.3.21.3)
-
----
-
-<h3>Version 156.3.20 beta <span class="date">21/10/2026</span></h3>
-<ul>
-  <li>Update to Chromium 156.0.8078.48</li>
-  <li>Bookmarks can now follow your link opening rules when enabled in Settings</li>
-  <li>Brainbox can now use bookmarks, manage link opening rules and look up your keyboard shortcuts</li>
-  <li>Ask Brainbox to start Focus Mode or open a new webdock window</li>
-  <li>Find recent Brainbox chats in webdock Group and App tooltips and reopen them in one click</li>
-  <li>Brainbox chats now show their starting Space, Group and App, with a shortcut back</li>
-  <li>Fixed Wavebox unexpectedly quitting at launch on macOS</li>
-  <li>Fixed Evernote Web Clipper failing to clip pages in other spaces</li>
-  <li>On large Mac displays, the toolbar and webdock should no longer flash white during animations</li>
-  <li>Various UI polish and visual fixes</li>
-</ul>
-
-[Downloads](https://wavebox.io/download/release/156.3.20.3)
 
 ---
 [More versions](https://wavebox.io/changelog/beta/)
