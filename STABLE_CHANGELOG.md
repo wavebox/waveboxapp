@@ -1,3 +1,19 @@
+<h3>Version 158.3.43 <span class="date">2/12/2026</span></h3>
+<h4>🔧 Updates &amp; improvements</h4>
+<ul>
+  <li>Update to Chromium 158.0.8127.108</li>
+  <li>The Brainbox skills picker now opens as a popover centred over the window it was opened from</li>
+</ul>
+
+<h4>🐛 Fixes</h4>
+<ul>
+  <li>Fix a crash that could happen when focus returned from the webdock</li>
+</ul>
+
+[Downloads](https://wavebox.io/download/release/158.3.43.2)
+
+---
+
 <h3>Version 158.3.39 <span class="date">25/11/2026</span></h3>
 <ul>
   <li>Update to Chromium 158.0.8127.89</li>
@@ -283,43 +299,6 @@
 </ul>
 
 [Downloads](https://wavebox.io/download/release/155.3.12.2)
-
----
-
-<h3>Version 154.3.5 <span class="date">24/9/2026</span></h3>
-<p>This patchfix release fixes a crash issue reported by some users in version 154.3.2. Here's everything else that's new:</p>
-<ul>
-  <li>Update to Chromium 154.0.8037.58</li>
-  <li>Added support for links that open websites directly in Wavebox</li>
-  <li>Collapse or expand all webdock groups using a keyboard shortcut or the divider menu</li>
-  <li>Bring active Connect calls between windows and keep calls in the selected conversation</li>
-  <li>Show warnings and one-click fixes when app settings prevent link opening rules from running</li>
-  <li>Improve browser imports with recent browsers first and clearer macOS permission prompts and guidance</li>
-  <li>Keep tabs intact when moving between windows or recovering from interrupted tab operations</li>
-  <li>Fix crashes when preloading pages, checking translation, opening site permissions, and closing Wavebox</li>
-  <li>Fix crashes when using Apple Intelligence writing tools or moving extension side panels between windows</li>
-  <li>Fix a macOS crash when replacing text with Apple Intelligence writing tools</li>
-  <li>Fix a crash when an extension side panel updates after moving between windows</li>
-  <li>Fix a browser crash when closing tabs that belong to a split view</li>
-  <li>Fix selected tabs reopening after closing several at once</li>
-  <li>Restore ClickUp unread counts and recognize more Outlook addresses when boosting tabs</li>
-  <li>Fix split view app switching failing or leaving the picker stuck</li>
-  <li>Preserve space and app ordering when importing shared templates and switching webdock layouts</li>
-  <li>Preserve the shared order of spaces and apps when importing templates</li>
-  <li>Use the selected Space consistently when adding duplicate apps</li>
-  <li>Keep the RSS widget working when a feed contains malformed content</li>
-  <li>Prevent errors when a tab drag from the webdock is cancelled</li>
-  <li>Fix the webdock showing an error screen when dragging certain items</li>
-  <li>Usability fixes for macOS Golden Gate when importing browser profiles</li>
-  <li>Various stability improvements and visual fixes</li>
-  <li>Various UI polish and visual fixes</li>
-  <li>Fix a potential crash when extensions stop running in separate spaces</li>
-  <li>Fix undo and redo errors after a note is updated in another editor</li>
-  <li>Fix the RSS widget failing when a feed contains malformed content</li>
-  <li>Various UI polish and visual fixes</li>
-</ul>
-
-[Downloads](https://wavebox.io/download/release/154.3.5.2)
 
 ---
 [More versions](https://wavebox.io/changelog/stable/)
