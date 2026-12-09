@@ -1,3 +1,26 @@
+<h3>Version 159.3.49 <span class="date">9/12/2026</span></h3>
+<ul>
+  <li>Update to Chromium 159.0.8154.59</li>
+  <li>Find your Brainbox chats from the search popup and open them straight in the side panel</li>
+  <li>Limit each Local MCP client to selected Spaces or Groups instead of sharing everything in Wavebox</li>
+  <li>Fix a macOS crash when the menubar icon is removed while its menu is open</li>
+  <li>Fix vertical tabs appearing in the main Wavebox window and webdock windows</li>
+  <li>Fix a crash when restoring a backup while memory saver is already turned on</li>
+  <li>Move Window to Group now works when some of the tabs are already in the destination window</li>
+  <li>Link rules can now also match pop-out windows, moving them into your window to follow the rule</li>
+  <li>Pages in installed web apps can now open in a floating window and return to their app window afterwards</li>
+  <li>Fix the section headings being hard to see in the link rule editor</li>
+  <li>Switch between stable and beta from a new Update channel dropdown in Settings &gt; About on macOS and Windows, without re-downloading</li>
+  <li>Chat with Settings can now see the dashboard you're viewing and add widgets to it for you</li>
+  <li>Search results now show which Space, group and app each result lives in, so same-named tabs are easy to tell apart</li>
+  <li>Search now bolds the matched words in each title and shows a result count on every section</li>
+  <li>Press Tab and Shift+Tab in search to move between filters</li>
+</ul>
+
+[Downloads](https://wavebox.io/download/release/159.3.49.2)
+
+---
+
 <h3>Version 158.3.43 <span class="date">2/12/2026</span></h3>
 <h4>🔧 Updates &amp; improvements</h4>
 <ul>
@@ -254,51 +277,6 @@
 </ul>
 
 [Downloads](https://wavebox.io/download/release/155.3.17.2)
-
----
-
-<h3>Version 155.3.12 <span class="date">7/10/2026</span></h3>
-<p></p>
-<h4>🆕 New!</h4>
-<ul>
-  <li>Create checklists in Smart Notes and keep their checked state when exporting</li>
-  <li>Use Chat with Settings inside Settings to adjust your setup</li>
-  <li>Add a dashboard Clock widget with custom time zones and optional seconds</li>
-</ul>
-
-<h4>🔧 Updates & improvements</h4>
-<ul>
-  <li>Update to Chromium 155.0.8059.40</li>
-  <li>Redesign the Navigator with Spaces, List and Map views, usage insights and extension memory tracking</li>
-  <li>Find dashboard shortcuts and tasks in search, and start dashboard searches just by typing</li>
-  <li>New Gmail and Outlook apps automatically follow your inbox preferences for unread counts</li>
-  <li>Add two and three minute options for automatically putting tabs to sleep</li>
-  <li>Add a 15-second inactivity option for Privacy Lock alongside simpler settings</li>
-</ul>
-
-<h4>🐛 Fixes</h4>
-<ul>
-  <li>Prevent cloud sync from losing offline edits, deleting extensions, or losing and duplicating bookmarks</li>
-  <li>Fix startup failures and crashes involving saved tab groups, incognito settings and older cookie preferences</li>
-  <li>Fix a crash when deleting a space or clearing its browsing data</li>
-  <li>Fix crashes when restoring saved tab groups and failures when syncing newly installed extensions</li>
-  <li>Fix crashes involving saved tab groups, incognito settings, and older cookie settings</li>
-  <li>Retry backup restores after incorrect passwords without disabling cloud sync or losing the restore session</li>
-  <li>Keep Wavebox signed in and able to start on networks requiring a Wi-Fi sign-in</li>
-  <li>Improve tab reliability when dragging, closing, or changing split tabs</li>
-  <li>Improve tab and split view reliability when dragging, closing or replacing tabs</li>
-  <li>Fix password imports from Chrome-family browsers on macOS and Windows</li>
-  <li>Keep pinned tabs pinned when restoring tabs from another updated device</li>
-  <li>Automatically resync spaces when changes conflict with newer updates</li>
-  <li>Restore maximized and fullscreen windows correctly when unlocking after another profile</li>
-  <li>Restore maximized and fullscreen windows correctly when unlocking multiple profiles</li>
-  <li>Fix the app store becoming unresponsive after refreshing while offline</li>
-  <li>Keep toolbar popups open when moving the pointer away on Linux</li>
-  <li>Hide the incognito option when unavailable while opening external links</li>
-  <li>Various UI polish and visual fixes across dashboards, search and Focus Mode</li>
-</ul>
-
-[Downloads](https://wavebox.io/download/release/155.3.12.2)
 
 ---
 [More versions](https://wavebox.io/changelog/stable/)
