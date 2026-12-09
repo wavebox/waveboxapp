@@ -1,3 +1,21 @@
+<h3>Version 159.3.49 beta <span class="date">9/12/2026</span></h3>
+<ul>
+  <li>Fix a crash when restoring a backup while memory saver is already turned on</li>
+  <li>Move Window to Group now works when some of the tabs are already in the destination window</li>
+  <li>Link rules can now also match pop-out windows, moving them into your window to follow the rule</li>
+  <li>Pages in installed web apps can now open in a floating window and return to their app window afterwards</li>
+  <li>Fix the section headings being hard to see in the link rule editor</li>
+  <li>Switch between stable and beta from a new Update channel dropdown in Settings &gt; About on macOS and Windows, without re-downloading</li>
+  <li>Chat with Settings can now see the dashboard you're viewing and add widgets to it for you</li>
+  <li>Search results now show which Space, group and app each result lives in, so same-named tabs are easy to tell apart</li>
+  <li>Search now bolds the matched words in each title and shows a result count on every section</li>
+  <li>Press Tab and Shift+Tab in search to move between filters</li>
+</ul>
+
+[Downloads](https://wavebox.io/download/release/159.3.49.3)
+
+---
+
 <h3>Version 159.3.45 beta <span class="date">4/12/2026</span></h3>
 <ul>
   <li>Update to Chromium 159.0.8154.59</li>
@@ -132,22 +150,6 @@
 </ul>
 
 [Downloads](https://wavebox.io/download/release/157.3.23.3)
-
----
-
-<h3>Version 157.3.22 beta <span class="date">28/10/2026</span></h3>
-<ul>
-  <li>Open links in other browsers and desktop apps using rules or right-click menus</li>
-  <li>Select, export, or delete multiple Smart Notes with confirmation before permanent deletion</li>
-  <li>Collection shortcuts and folders now open in their chosen group and Space</li>
-  <li>Links sent to another profile can be retried if that profile does not respond</li>
-  <li>Closing a split view no longer crashes Wavebox, and its tabs remain individually restorable</li>
-  <li>Fix a crash with context menus and tabbed app windows</li>
-  <li>Fix a bug where Wavebox would fail to set itself as the default mail app</li>
-  <li>Various small stability improvements and visual fixes across Wavebox</li>
-</ul>
-
-[Downloads](https://wavebox.io/download/release/157.3.22.3)
 
 ---
 [More versions](https://wavebox.io/changelog/beta/)
