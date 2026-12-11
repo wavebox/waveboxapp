@@ -1,3 +1,18 @@
+<h3>Version 160.3.50 beta <span class="date">11/12/2026</span></h3>
+<ul>
+  <li>Update to Chromium 160.0.8195.20</li>
+  <li>Fix the save-to-collection prompt vanishing, and losing changes, when closing a tracked shortcuts window</li>
+  <li>Fix the main window being lost after cancelling a "Leave site?" prompt while closing another window</li>
+  <li>Closing the main window now minimises it when the menubar icon is off, instead of hiding it with no way back</li>
+  <li>Ctrl+W (Cmd+W) on the main window's last tab now behaves the same as the window's close button</li>
+  <li>Fix Ctrl+W (Cmd+W) in a floating window closing a hidden or minimised main window</li>
+  <li>The main window close setting is now kept per machine instead of syncing between computers</li>
+</ul>
+
+[Downloads](https://wavebox.io/download/release/160.3.50.3)
+
+---
+
 <h3>Version 159.3.49 beta <span class="date">9/12/2026</span></h3>
 <ul>
   <li>Fix a crash when restoring a backup while memory saver is already turned on</li>
@@ -140,16 +155,6 @@
 </ul>
 
 [Downloads](https://wavebox.io/download/release/157.3.25.3)
-
----
-
-<h3>Version 157.3.23 beta <span class="date">29/10/2026</span></h3>
-<ul>
-  <li>Update to Chromium 157.0.8103.27</li>
-  <li>Chat with Settings can create and organize multiple Groups and their tabs at once</li>
-</ul>
-
-[Downloads](https://wavebox.io/download/release/157.3.23.3)
 
 ---
 [More versions](https://wavebox.io/changelog/beta/)
