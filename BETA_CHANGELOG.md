@@ -1,3 +1,14 @@
+<h3>Version 160.3.51 beta <span class="date">15/12/2026</span></h3>
+<ul>
+  <li>Sync now reconnects smoothly and quickly when Wavebox servers restart for an update</li>
+  <li>Fix clicking the Wavebox menubar icon on Linux not bringing Wavebox back</li>
+  <li>Fix apps sometimes failing to register as link handlers after another app was removed</li>
+</ul>
+
+[Downloads](https://wavebox.io/download/release/160.3.51.3)
+
+---
+
 <h3>Version 160.3.50 beta <span class="date">11/12/2026</span></h3>
 <ul>
   <li>Update to Chromium 160.0.8195.20</li>
@@ -133,28 +144,6 @@
 </ul>
 
 [Downloads](https://wavebox.io/download/release/158.3.32.3)
-
----
-
-<h3>Version 157.3.25 beta <span class="date">4/11/2026</span></h3>
-<ul>
-  <li>Update to Chromium 157.0.8103.39</li>
-  <li>Clear browsing data from a chosen Space and time range</li>
-  <li>Open an entire collection from search results in a new window as tab groups</li>
-  <li>Change group and app colours separately across a Space, with previews before applying them</li>
-  <li>Sort link opening rules by column to find and review them more easily</li>
-  <li>Focus sounds now have their own tab, animated indicators, and continue playing after closing the panel</li>
-  <li>Tabs now stay with moved apps across devices, preserving their order and opening the correct Space</li>
-  <li>Moving a tab to another Space now keeps the page open until its replacement is ready</li>
-  <li>Fixed crashes when opening Wavebox panels or closing dialogs on macOS</li>
-  <li>Your first bookmark edit after joining sync now uploads instead of being replaced</li>
-  <li>Repairing app data no longer leaves apps with blank tabs</li>
-  <li>Automatic sign-in now works for profiles launched without an open window</li>
-  <li>Remember my choice now works for links opened from tabs within apps</li>
-  <li>Reopen closed tab now tracks the latest closed tab while its menu remains open</li>
-</ul>
-
-[Downloads](https://wavebox.io/download/release/157.3.25.3)
 
 ---
 [More versions](https://wavebox.io/changelog/beta/)
