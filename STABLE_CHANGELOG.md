@@ -1,3 +1,24 @@
+<h3>Version 159.3.54 <span class="date">17/12/2026</span></h3>
+<ul>
+  <li>Update to Chromium 159.0.8154.108</li>
+  <li>Fix the save-to-collection prompt vanishing, and losing changes, when closing a tracked shortcuts window</li>
+  <li>Fix the main window being lost after cancelling a "Leave site?" prompt while closing another window</li>
+  <li>Closing the main window now minimises it when the menubar icon is off, instead of hiding it with no way back</li>
+  <li>Ctrl+W (Cmd+W) on the main window's last tab now behaves the same as the window's close button</li>
+  <li>Fix Ctrl+W (Cmd+W) in a floating window closing a hidden or minimised main window</li>
+  <li>The main window close setting is now kept per machine instead of syncing between computers</li>
+  <li>Sync now reconnects smoothly and quickly when Wavebox servers restart for an update</li>
+  <li>Fix clicking the Wavebox menubar icon on Linux not bringing Wavebox back</li>
+  <li>Fix apps sometimes failing to register as link handlers after another app was removed</li>
+  <li>Automatically positioned tabs now stay on the toolbar row whenever they fit, instead of dropping to a second row too early</li>
+  <li>Automatic tab positioning now takes tab groups and your Tab Scrolling setting into account</li>
+  <li>Fix broken and outdated help links in the onboarding tour, settings and other screens</li>
+</ul>
+
+[Downloads](https://wavebox.io/download/release/159.3.54.2)
+
+---
+
 <h3>Version 159.3.49 <span class="date">9/12/2026</span></h3>
 <ul>
   <li>Update to Chromium 159.0.8154.59</li>
@@ -242,41 +263,6 @@
 </ul>
 
 [Downloads](https://wavebox.io/download/release/155.3.18.2)
-
----
-
-<h3>Version 155.3.17 <span class="date">14/10/2026</span></h3>
-<p></p>
-<h4>🆕 New!</h4>
-<ul>
-  <li>Group desktop web apps by Space and identify each copy with Space icons</li>
-  <li>Keep tabs awake from the tab menu in every window</li>
-  <li>Added an option to show group names beneath their icons in the webdock</li>
-</ul>
-
-<h4>🔧 Updates & improvements</h4>
-<ul>
-  <li>Update to Chromium 155.0.8059.80</li>
-  <li>Reduce graphics memory use and prevent toolbar and webdock flashing on large, high-resolution displays</li>
-  <li>Keep bookmark folders organised as Groups when importing from another browser</li>
-  <li>Improve automatic Gmail unread counts for more inbox layouts, with clearer guidance for custom setups</li>
-  <li>Tabs controlled by AI agents or open developer tools now stay awake automatically</li>
-  <li>Quickly find and open an existing app when adding another copy creates a new Space</li>
-  <li>Choose where to open external links when the selected profile fails to respond</li>
-</ul>
-
-<h4>🐛 Fixes</h4>
-<ul>
-  <li>Fixed a crash when updating a window with no tabs</li>
-  <li>Fixed a crash when extensions install while a profile is closing</li>
-  <li>Dashboards now recover automatically when an update interrupts loading</li>
-  <li>Fixed misplaced popups on Linux Wayland and windows staying dimmed after closing dialogs on macOS</li>
-  <li>Fixed special characters appearing incorrectly in Gmail recipients and subjects when composing from links</li>
-  <li>Several fixes for app lists, Chat with Settings and diagnostic reports</li>
-  <li>Various UI polish and visual fixes</li>
-</ul>
-
-[Downloads](https://wavebox.io/download/release/155.3.17.2)
 
 ---
 [More versions](https://wavebox.io/changelog/stable/)
