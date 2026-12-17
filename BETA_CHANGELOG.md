@@ -1,3 +1,15 @@
+<h3>Version 160.3.54 beta <span class="date">17/12/2026</span></h3>
+<ul>
+  <li>Update to Chromium 160.0.8195.45</li>
+  <li>Automatically positioned tabs now stay on the toolbar row whenever they fit, instead of dropping to a second row too early</li>
+  <li>Automatic tab positioning now takes tab groups and your Tab Scrolling setting into account</li>
+  <li>Fix broken and outdated help links in the onboarding tour, settings and other screens</li>
+</ul>
+
+[Downloads](https://wavebox.io/download/release/160.3.54.3)
+
+---
+
 <h3>Version 160.3.51 beta <span class="date">15/12/2026</span></h3>
 <ul>
   <li>Sync now reconnects smoothly and quickly when Wavebox servers restart for an update</li>
@@ -122,28 +134,6 @@
 </ul>
 
 [Downloads](https://wavebox.io/download/release/158.3.35.3)
-
----
-
-<h3>Version 158.3.32 beta <span class="date">10/11/2026</span></h3>
-<ul>
-  <li>Update to Chromium 158.0.8127.19</li>
-  <li>UI tweaks and fixes the desktop web apps library to make it easier to use</li>
-  <li>Browser imports on Mac now offer clearer access steps and explain what happened when you return</li>
-  <li>Wavebox now installs on RHEL, AlmaLinux and Rocky Linux 9 without extra Qt packages</li>
-  <li>Linux screen sharing and shortcuts now use Wavebox's own desktop permissions</li>
-  <li>Focus mode settings now fit without scrolling, with clearer space controls and a tidier sounds list</li>
-  <li>Damaged widgets no longer block startup or backups, and recoverable data stays in an archive</li>
-  <li>Web pages with certain WebSocket links no longer crash their tabs</li>
-  <li>Fixes for the Linux, Windows and macOS installers and update flows</li>
-  <li>Wavebox now recovers duplicate main windows on Windows and avoids opening more</li>
-  <li>Confirmation dialogs now block attempts to delete protected spaces</li>
-  <li>Gmail, Outlook, Slack and ClickUp integrations keep updating when a script briefly fails to load</li>
-  <li>Sign-in prompts appear promptly when a password manager fails to answer, instead of leaving apps blank</li>
-  <li>Temporary browser import errors no longer reselect profiles you previously unticked</li>
-</ul>
-
-[Downloads](https://wavebox.io/download/release/158.3.32.3)
 
 ---
 [More versions](https://wavebox.io/changelog/beta/)
