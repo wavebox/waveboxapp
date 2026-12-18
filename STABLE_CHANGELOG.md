@@ -1,3 +1,26 @@
+<h3>Version 159.3.55 <span class="date">18/12/2026</span></h3>
+
+<ul>
+  <li>Update to Chromium 159.0.8154.113</li>
+  <li>Update to Chromium 159.0.8154.108</li>
+  <li>Fix the save-to-collection prompt vanishing, and losing changes, when closing a tracked shortcuts window</li>
+  <li>Fix the main window being lost after cancelling a "Leave site?" prompt while closing another window</li>
+  <li>Closing the main window now minimises it when the menubar icon is off, instead of hiding it with no way back</li>
+  <li>Ctrl+W (Cmd+W) on the main window's last tab now behaves the same as the window's close button</li>
+  <li>Fix Ctrl+W (Cmd+W) in a floating window closing a hidden or minimised main window</li>
+  <li>The main window close setting is now kept per machine instead of syncing between computers</li>
+  <li>Sync now reconnects smoothly and quickly when Wavebox servers restart for an update</li>
+  <li>Fix clicking the Wavebox menubar icon on Linux not bringing Wavebox back</li>
+  <li>Fix apps sometimes failing to register as link handlers after another app was removed</li>
+  <li>Automatically positioned tabs now stay on the toolbar row whenever they fit, instead of dropping to a second row too early</li>
+  <li>Automatic tab positioning now takes tab groups and your Tab Scrolling setting into account</li>
+  <li>Fix broken and outdated help links in the onboarding tour, settings and other screens</li>
+</ul>
+
+[Downloads](https://wavebox.io/download/release/159.3.55.2)
+
+---
+
 <h3>Version 159.3.54 <span class="date">17/12/2026</span></h3>
 <ul>
   <li>Update to Chromium 159.0.8154.108</li>
@@ -245,24 +268,6 @@
 </ul>
 
 [Downloads](https://wavebox.io/download/release/156.3.20.2)
-
----
-
-<h3>Version 155.3.18 <span class="date">19/10/2026</span></h3>
-<ul>
-  <li>Update to Chromium 155.0.8059.85</li>
-  <li>Use link opening rules to send links to other browsers and desktop apps</li>
-  <li>Connect adds message formatting controls, room drafts, file sharing through drag and drop or paste, file previews, clearer call controls and microphone muting without leaving your call</li>
-  <li>Fix a crash when dragging a tab to create a top and bottom split</li>
-  <li>Fix rapid app and group switching jumping back to an earlier selection</li>
-  <li>Keep Connect calls muted when moving between windows, and keep the camera off when joining by voice</li>
-  <li>Fix Beam transfers getting stuck downloading or stopping prematurely on slow connections</li>
-  <li>Fix sleeping apps staying covered by a dark overlay after waking</li>
-  <li>Keep app popup dialogs within the visible screen area</li>
-  <li>Various UI polish and visual fixes</li>
-</ul>
-
-[Downloads](https://wavebox.io/download/release/155.3.18.2)
 
 ---
 [More versions](https://wavebox.io/changelog/stable/)
